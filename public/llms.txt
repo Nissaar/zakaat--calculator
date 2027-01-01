@@ -1,0 +1,16 @@
+# Zakaat.info — Zakat Calculator
+
+> Free, privacy-first Zakat calculator for gold (24k, 22k, 21k, 19k, 18k, 14k, 9k), silver, and cash savings with Hanafi Nisaab benchmarks.
+
+Zakaat.info calculates Zakat (2.5%) on gold jewelry and bullion by karat purity, silver holdings, and cash savings. All calculations run 100% locally in the user's browser with no account required and no financial data sent to any server. Works offline as an installable Progressive Web App (PWA).
+
+## What It Calculates
+
+- **Gold purity conversion**: Converts 24k, 22k, 21k, 19k, 18k, 14k, and 9k gold weights into equivalent 24k pure gold grams and monetary value.
+- **Silver assets**: Calculates monetary value of silver holdings from weight and per-gram price.
+- **Cash & money savings**: Evaluates combined savings against Hanafi silver Nisaab benchmarks (612g and 653g silver equivalent).
+- **Combined 2.5% Zakat**: Computes total Zakatable assets and the 2.5% Zakat due.
+
+## URL
+
+- [Zakat Calculator](https://zakaat.info/): Free online gold, silver, and money Zakat calculator.

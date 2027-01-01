@@ -3,17 +3,95 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Zakat Calculator</title>
-    <meta name="description" content="Calculate your Zakat for Gold and Money accurately" />
+    <title>Zakaat.info — Free Gold, Silver &amp; Money Zakat Calculator (2.5% &amp; Nisaab)</title>
+    <meta name="description" content="Calculate your 2.5% Zakat accurately for gold (24k, 22k, 21k, 19k, 18k, 14k, 9k), silver, and cash savings using Hanafi Nisaab benchmarks. Free, offline-ready, and 100% private." />
+    <link rel="canonical" href="https://zakaat.info/" />
     <meta name="theme-color" content="#065f46" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Zakaat.info" />
+    <meta property="og:title" content="Zakaat.info — Free Gold, Silver &amp; Money Zakat Calculator" />
+    <meta property="og:description" content="Calculate your 2.5% Zakat for gold by karat purity, silver, and cash savings using Hanafi Nisaab benchmarks. Runs privately in your browser." />
+    <meta property="og:url" content="https://zakaat.info/" />
+    <meta property="og:image" content="https://zakaat.info/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Zakaat.info — Free Gold, Silver &amp; Money Zakat Calculator" />
+    <meta name="twitter:description" content="Calculate your 2.5% Zakat for gold (24k–9k), silver, and cash savings privately in your browser." />
+    <meta name="twitter:image" content="https://zakaat.info/og.png" />
     <link rel="icon" type="image/svg+xml" href="/icon.svg" />
-    <link rel="apple-touch-icon" href="/icon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "Zakaat.info — Zakat Calculator",
+          "url": "https://zakaat.info/",
+          "description": "Free, privacy-first Zakat calculator for gold (24k, 22k, 21k, 19k, 18k, 14k, 9k), silver, and cash savings using Hanafi Nisaab benchmarks.",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Web",
+          "inLanguage": "en",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "MUR"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How does Zakaat.info calculate Zakat on gold of different karats?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Zakaat.info converts 24k, 22k, 21k, 19k, 18k, 14k, and 9k gold weights into their equivalent 24k pure gold grams, multiplies by your current 24k gold price per gram, and computes 2.5% Zakat on combined Zakatable assets."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What Nisaab benchmarks does Zakaat.info support?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Zakaat.info displays Hanafi Nisaab benchmarks for gold and silver (612g and 653g silver equivalents) so you can check whether your gold, silver, and cash savings meet the Nisaab threshold."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is my financial information stored or sent to a server?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. All Zakat calculations run 100% locally in your browser. Zakaat.info requires no sign-up and never transmits your asset amounts to any server."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
     <!-- Umami: cookie-free visitor statistics (self-hosted). -->
     <script defer src="https://umami.nissaar.com/script.js" data-website-id="c2027d23-4f6f-4560-a546-545aa5630f83" data-domains="zakaat.info,www.zakaat.info"></script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main>
+        <h1>Zakat Calculator — Gold, Silver &amp; Money (Zakaat.info)</h1>
+        <p>Calculate your 2.5% Zakat accurately for gold (24k, 22k, 21k, 19k, 18k, 14k, and 9k), silver, and cash savings using Hanafi Nisaab benchmarks. Everything runs privately in your browser with no account required.</p>
+        <section>
+          <h2>What You Can Calculate</h2>
+          <ul>
+            <li>Gold assets: automatic purity conversion from 24k, 22k, 21k, 19k, 18k, 14k, and 9k to pure 24k gold grams.</li>
+            <li>Silver assets: total value based on weight and current silver price per gram.</li>
+            <li>Cash and savings: compared against Hanafi silver Nisaab thresholds (612g and 653g).</li>
+            <li>Combined 2.5% Zakat summary across all Zakatable assets.</li>
+          </ul>
+        </section>
+      </main>
+    </div>
+    <noscript>Enable JavaScript to use the interactive Zakat calculator.</noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
-
